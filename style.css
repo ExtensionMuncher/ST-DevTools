@@ -1,0 +1,13 @@
+#f12-settings .menu_button { width:100%; min-height:40px; margin:4px 0; justify-content:center; }
+#f12-capture-dialog { box-sizing:border-box; width:min(92vw,850px); max-width:calc(100vw - 16px); max-height:calc(100vh - 16px); max-height:calc(100dvh - 16px); overflow:auto; overscroll-behavior:contain; padding:12px; background:var(--SmartThemeBlurTintColor,#222); color:var(--SmartThemeBodyColor,#eee); border:1px solid var(--SmartThemeBorderColor,#555); border-radius:10px; backdrop-filter:blur(var(--SmartThemeBlurStrength,10px)); }
+#f12-capture-dialog::backdrop { background:rgba(0,0,0,.6); }
+#f12-capture-dialog .menu_button { display:inline-flex; width:auto; min-height:40px; margin:4px 4px 4px 0; white-space:nowrap; }
+#f12-capture-dialog .f12-controls { display:flex; flex-wrap:wrap; align-items:center; gap:6px; }
+#f12-capture-dialog .f12-controls > * { max-width:100%; margin:0; }
+#f12-capture-dialog select { width:auto; min-height:40px; }
+#f12-capture-dialog input[type=search] { flex:1; min-width:0; width:auto; min-height:40px; }
+#f12-capture-dialog pre { white-space:pre-wrap; overflow-wrap:anywhere; max-height:45dvh; overflow:auto; font-family:var(--monoFontFamily,monospace); font-size:12px; text-align:start; padding:8px; background:var(--black30a,rgba(0,0,0,.3)); border-radius:5px; }
+@media(max-width:600px) {
+ #f12-capture-dialog { width:calc(100vw - 16px); padding:10px; }
+ #f12-capture-dialog input[type=search] { flex:1 1 100%; }
+}
