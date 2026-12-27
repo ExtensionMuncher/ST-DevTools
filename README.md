@@ -67,7 +67,7 @@ F12 is intended for desktop and mobile browsers, including remote SillyTavern ac
 
 ## Credits
 
-Developed by **Reticent Aoi** for SillyTavern.
+Developed by **ExtensionMuncher** for SillyTavern.
 
 Powered by [Eruda 3.4.3](https://www.npmjs.com/package/eruda/v/3.4.3), distributed under the MIT license. The bundled upstream license is available in [`vendor/LICENSE`](vendor/LICENSE).
 
